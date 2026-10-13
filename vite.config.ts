@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/moji-nose/',
-        name: '文字のせ',
-        short_name: '文字のせ',
+        name: '文字入れ',
+        short_name: '文字入れ',
         description:
           '写真に文字をのせる。アップロードなし。無料・広告なし・ログイン不要・オフライン。Put text on a photo. Nothing is uploaded. Free, no ads, no login, offline.',
         lang: 'ja',

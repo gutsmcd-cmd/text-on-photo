@@ -19,7 +19,7 @@ interface Layer {
 }
 interface State { lang: Lang }
 
-let state: State = { lang: 'ja' };
+let state: State = { lang: 'en' };
 let t: Dict = dicts.ja;
 let imgEl: HTMLImageElement | null = null;
 let imgUrl = '';
@@ -38,7 +38,7 @@ document.body.append(fileInput);
 function isLang(v: unknown): v is Lang { return v === 'ja' || v === 'en'; }
 function normalize(raw: unknown): State {
   const o = raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {};
-  return { lang: isLang(o.lang) ? o.lang : 'ja' };
+  return { lang: isLang(o.lang) ? o.lang : 'en' };
 }
 
 let saveChain: Promise<void> = Promise.resolve();
@@ -350,7 +350,7 @@ window.addEventListener('resize', () => placeAll());
 async function boot(): Promise<void> {
   await askPersist();
   try { state = normalize(await idbLoad(DB)); }
-  catch { state = { lang: 'ja' }; showSaveBanner(); }
+  catch { state = { lang: 'en' }; showSaveBanner(); }
   t = dicts[state.lang];
   document.documentElement.lang = state.lang;
   document.title = t.app;

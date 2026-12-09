@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/moji-nose/',
+        id: '/text-on-photo/',
         name: 'Text on Photo',
         short_name: 'Text on Photo',
         description:

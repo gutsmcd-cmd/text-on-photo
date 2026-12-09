@@ -226,7 +226,7 @@ async function exportPng(): Promise<void> {
   }
   const blob = await new Promise<Blob | null>((res) => canvas.toBlob((b) => res(b), 'image/png'));
   if (!blob) { toast(t.exportFail); return; }
-  downloadBlob(blob, 'moji-nose.png');
+  downloadBlob(blob, 'text-on-photo.png');
 }
 
 function render(): void {
